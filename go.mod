@@ -12,7 +12,7 @@ require (
 	github.com/hashicorp/packer-plugin-sdk v0.6.14
 	github.com/stretchr/testify v1.12.1
 	github.com/zclconf/go-cty v1.19.0
-	go.mws.cloud/go-sdk v0.31.0
+	go.mws.cloud/go-sdk v0.33.0
 	go.mws.cloud/util-toolset v0.15.1
 	go.uber.org/mock v0.6.0
 	gopkg.in/yaml.v3 v3.0.1
